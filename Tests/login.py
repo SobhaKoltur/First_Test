@@ -5,7 +5,7 @@ import Variables
 
 
 class TestLogin(baseTest):
-
+    # Testing valid login
     def test_valid_login(self,logger):
         # rely on self.driver provided by baseTest's fixtures
         login_page = LoginPage(self.driver)
